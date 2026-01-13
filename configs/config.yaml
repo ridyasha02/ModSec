@@ -1,0 +1,29 @@
+logging:
+  level: INFO
+  logfile: logs/proxy.log
+mode:
+  secure: true
+network:
+  csp_listen_host: 127.0.0.1
+  csp_listen_port: 1502
+  modbus_server_host: 127.0.0.1
+  modbus_server_port: 15020
+  ssp_listen_host: 127.0.0.1
+  ssp_listen_port: null
+policy:
+  allow_functions:
+  - 1
+  - 2
+  - 3
+  - 4
+  allowed_register_range:
+  - 0
+  - 199
+  deny_functions:
+  - 5
+  - 6
+  - 15
+  - 16
+psk:
+  id: demo
+  key_hex: 746869735f69735f31365f627974656b

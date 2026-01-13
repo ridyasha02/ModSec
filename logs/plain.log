@@ -1,0 +1,40 @@
+2025-12-09 15:21:02,311 {'kind': 'INFO', 'msg': 'client_connected', 'server': '127.0.0.1:15020'}
+2025-12-09 15:21:02,311 {'kind': 'REQUEST', 'msg': 'read_holding', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:21:02,311 {'kind': 'RESPONSE', 'msg': 'read_holding', 'values': [17, 17]}
+2025-12-09 15:21:02,311 {'kind': 'REQUEST', 'msg': 'write_single', 'fc': 6, 'addr': 0, 'value': 999}
+2025-12-09 15:21:02,311 {'kind': 'RESPONSE', 'msg': 'write_single', 'status': 'ok'}
+2025-12-09 15:21:02,311 {'kind': 'REQUEST', 'msg': 'read_holding_2', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:21:02,311 {'kind': 'RESPONSE', 'msg': 'read_holding_2', 'values': [999, 17]}
+2025-12-09 15:21:02,311 {'kind': 'INFO', 'msg': 'client_disconnected'}
+2025-12-09 15:23:46,325 {'kind': 'INFO', 'msg': 'client_connected', 'server': '127.0.0.1:15020'}
+2025-12-09 15:23:46,325 {'kind': 'REQUEST', 'msg': 'read_holding', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:23:46,325 {'kind': 'RESPONSE', 'msg': 'read_holding', 'values': [999, 17]}
+2025-12-09 15:23:46,325 {'kind': 'REQUEST', 'msg': 'write_single', 'fc': 6, 'addr': 0, 'value': 999}
+2025-12-09 15:23:46,325 {'kind': 'RESPONSE', 'msg': 'write_single', 'status': 'ok'}
+2025-12-09 15:23:46,325 {'kind': 'REQUEST', 'msg': 'read_holding_2', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:23:46,325 {'kind': 'RESPONSE', 'msg': 'read_holding_2', 'values': [999, 17]}
+2025-12-09 15:23:46,325 {'kind': 'INFO', 'msg': 'client_disconnected'}
+2025-12-09 15:32:40,347 {'kind': 'INFO', 'msg': 'client_connected', 'server': '127.0.0.1:15020'}
+2025-12-09 15:32:40,347 {'kind': 'REQUEST', 'msg': 'read_holding', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:32:40,347 {'kind': 'RESPONSE', 'msg': 'read_holding', 'values': [999, 17]}
+2025-12-09 15:32:40,347 {'kind': 'REQUEST', 'msg': 'write_single', 'fc': 6, 'addr': 0, 'value': 999}
+2025-12-09 15:32:40,347 {'kind': 'RESPONSE', 'msg': 'write_single', 'status': 'ok'}
+2025-12-09 15:32:40,358 {'kind': 'REQUEST', 'msg': 'read_holding_2', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:32:40,358 {'kind': 'RESPONSE', 'msg': 'read_holding_2', 'values': [999, 17]}
+2025-12-09 15:32:40,358 {'kind': 'INFO', 'msg': 'client_disconnected'}
+2025-12-09 15:38:17,036 {'kind': 'INFO', 'msg': 'client_connected', 'server': '127.0.0.1:15020'}
+2025-12-09 15:38:17,036 {'kind': 'REQUEST', 'msg': 'read_holding', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:38:17,036 {'kind': 'RESPONSE', 'msg': 'read_holding', 'values': [999, 17]}
+2025-12-09 15:38:17,052 {'kind': 'REQUEST', 'msg': 'write_single', 'fc': 6, 'addr': 0, 'value': 999}
+2025-12-09 15:38:17,052 {'kind': 'RESPONSE', 'msg': 'write_single', 'status': 'ok'}
+2025-12-09 15:38:17,052 {'kind': 'REQUEST', 'msg': 'read_holding_2', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:38:17,052 {'kind': 'RESPONSE', 'msg': 'read_holding_2', 'values': [999, 17]}
+2025-12-09 15:38:17,052 {'kind': 'INFO', 'msg': 'client_disconnected'}
+2025-12-09 15:42:47,123 {'kind': 'INFO', 'msg': 'client_connected', 'server': '127.0.0.1:15020'}
+2025-12-09 15:42:47,133 {'kind': 'REQUEST', 'msg': 'read_holding', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:42:47,133 {'kind': 'RESPONSE', 'msg': 'read_holding', 'values': [17, 17]}
+2025-12-09 15:42:47,133 {'kind': 'REQUEST', 'msg': 'write_single', 'fc': 6, 'addr': 0, 'value': 999}
+2025-12-09 15:42:47,133 {'kind': 'RESPONSE', 'msg': 'write_single', 'status': 'ok'}
+2025-12-09 15:42:47,133 {'kind': 'REQUEST', 'msg': 'read_holding_2', 'fc': 3, 'addr': 0, 'count': 2}
+2025-12-09 15:42:47,133 {'kind': 'RESPONSE', 'msg': 'read_holding_2', 'values': [999, 17]}
+2025-12-09 15:42:47,133 {'kind': 'INFO', 'msg': 'client_disconnected'}

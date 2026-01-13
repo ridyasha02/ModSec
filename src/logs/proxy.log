@@ -1,0 +1,78 @@
+2025-12-09 16:25:48,285 {'event': 'CSP_CONN_START', 'peer': ('127.0.0.1', 50969), 'mode': 'PLAIN'}
+2025-12-09 16:25:48,301 {'event': 'CSP_PLAIN_CONNECTED', 'target': ('127.0.0.1', 15020)}
+2025-12-09 16:25:48,301 {'event': 'CSP_IN', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:25:48,320 {'event': 'CSP_OUT', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:25:48,321 {'event': 'CSP_IN', 'fc': 6, 'mode': 'PLAIN'}
+2025-12-09 16:25:48,321 {'event': 'CSP_BLOCK', 'fc': 6}
+2025-12-09 16:25:48,322 {'event': 'CSP_IN', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:25:48,322 {'event': 'CSP_OUT', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:25:48,323 {'event': 'CSP_ERROR', 'error': 'socket closed'}
+2025-12-09 16:25:48,323 {'event': 'CSP_CONN_END', 'peer': ('127.0.0.1', 50969)}
+2025-12-09 16:26:14,303 {'event': 'CSP_CONN_START', 'peer': ('127.0.0.1', 8160), 'mode': 'PLAIN'}
+2025-12-09 16:26:14,304 {'event': 'CSP_PLAIN_CONNECTED', 'target': ('127.0.0.1', 15020)}
+2025-12-09 16:26:14,304 {'event': 'CSP_IN', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:26:14,306 {'event': 'CSP_OUT', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:26:14,306 {'event': 'CSP_IN', 'fc': 6, 'mode': 'PLAIN'}
+2025-12-09 16:26:14,306 {'event': 'CSP_BLOCK', 'fc': 6}
+2025-12-09 16:26:14,307 {'event': 'CSP_IN', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:26:14,307 {'event': 'CSP_OUT', 'fc': 3, 'mode': 'PLAIN'}
+2025-12-09 16:26:14,308 {'event': 'CSP_ERROR', 'error': 'socket closed'}
+2025-12-09 16:26:14,308 {'event': 'CSP_CONN_END', 'peer': ('127.0.0.1', 8160)}
+2025-12-10 07:39:56,153 {'event': 'CSP_CONN_START', 'peer': ('127.0.0.1', 37664), 'mode': 'SECURE'}
+2025-12-10 07:39:56,157 {'event': 'SSP_CONN_START', 'peer': ('127.0.0.1', 37665)}
+2025-12-10 07:39:56,774 {'event': 'SSP_HANDSHAKE_OK'}
+2025-12-10 07:39:56,774 {'event': 'CSP_HANDSHAKE_OK'}
+2025-12-10 07:39:56,774 {'event': 'CSP_IN', 'fc': 3, 'mode': 'SECURE'}
+2025-12-10 07:39:56,790 {'event': 'SSP_PLC_CONNECTED'}
+2025-12-10 07:39:56,806 {'event': 'SSP_IN', 'len': 12}
+2025-12-10 07:39:56,821 {'event': 'SSP_OUT', 'len': 13}
+2025-12-10 07:39:56,821 {'event': 'CSP_OUT', 'fc': 3, 'mode': 'SECURE'}
+2025-12-10 07:39:56,821 {'event': 'CSP_IN', 'fc': 6, 'mode': 'SECURE'}
+2025-12-10 07:39:56,821 {'event': 'CSP_BLOCK', 'fc': 6}
+2025-12-10 07:39:56,821 {'event': 'CSP_IN', 'fc': 3, 'mode': 'SECURE'}
+2025-12-10 07:39:56,821 {'event': 'SSP_IN', 'len': 12}
+2025-12-10 07:39:56,821 {'event': 'SSP_OUT', 'len': 13}
+2025-12-10 07:39:56,821 {'event': 'CSP_OUT', 'fc': 3, 'mode': 'SECURE'}
+2025-12-10 07:39:56,821 {'event': 'CSP_ERROR', 'error': 'socket closed'}
+2025-12-10 07:39:56,821 {'event': 'CSP_CONN_END', 'peer': ('127.0.0.1', 37664)}
+2025-12-10 07:39:56,821 {'event': 'SSP_ERROR', 'error': 'socket closed'}
+2025-12-10 07:39:56,821 {'event': 'SSP_CONN_END', 'peer': ('127.0.0.1', 37665)}
+2025-12-10 12:43:49,460 {'event': 'csp_start', 'listen': '127.0.0.1:1502'}
+2025-12-10 12:45:07,384 {'event': 'ssp_start', 'listen': '127.0.0.1:16002'}
+2025-12-10 12:45:18,128 {'event': 'csp_start', 'listen': '127.0.0.1:1502'}
+2025-12-10 12:45:37,972 {'event': 'connect', 'side': 'csp', 'peer': "('127.0.0.1', 24834)"}
+2025-12-10 12:45:37,987 {'event': 'connect', 'side': 'ssp', 'peer': "('127.0.0.1', 24835)"}
+2025-12-10 12:45:38,006 {'event': 'handshake_ok', 'side': 'ssp', 'peer': "('127.0.0.1', 24835)"}
+2025-12-10 12:45:38,006 {'event': 'handshake_ok', 'side': 'csp', 'peer': "('127.0.0.1', 24834)"}
+2025-12-10 12:45:38,007 {'event': 'CSP_IN', 'fc': 3}
+2025-12-10 12:45:38,011 {'event': 'plc_connect', 'host': '127.0.0.1', 'port': 15020}
+2025-12-10 12:45:38,012 {'event': 'CSP_OUT', 'len': 91}
+2025-12-10 12:45:38,012 {'event': 'SSP_IN', 'len': 12}
+2025-12-10 12:45:38,016 {'event': 'SSP_OUT', 'len': 13}
+2025-12-10 12:45:38,017 {'event': 'CSP_IN', 'fc': 6}
+2025-12-10 12:45:38,017 {'event': 'blocked_fc', 'fc': 6}
+2025-12-10 12:45:38,018 {'event': 'CSP_IN', 'fc': 3}
+2025-12-10 12:45:38,018 {'event': 'CSP_OUT', 'len': 91}
+2025-12-10 12:45:38,018 {'event': 'SSP_IN', 'len': 12}
+2025-12-10 12:45:38,018 {'event': 'SSP_OUT', 'len': 13}
+2025-12-10 12:45:38,019 {'event': 'disconnect', 'side': 'csp', 'peer': "('127.0.0.1', 24834)"}
+2025-12-10 12:45:38,020 {'event': 'disconnect', 'side': 'ssp', 'peer': "('127.0.0.1', 24835)"}
+2025-12-10 12:59:38,469 {'event': 'ssp_start', 'listen': '127.0.0.1:16002'}
+2025-12-10 12:59:48,777 {'event': 'csp_start', 'listen': '127.0.0.1:1502'}
+2025-12-10 12:59:59,151 {'event': 'connect', 'side': 'csp', 'peer': "('127.0.0.1', 51015)"}
+2025-12-10 12:59:59,151 {'event': 'connect', 'side': 'ssp', 'peer': "('127.0.0.1', 51016)"}
+2025-12-10 12:59:59,167 {'event': 'handshake_ok', 'side': 'ssp', 'peer': "('127.0.0.1', 51016)"}
+2025-12-10 12:59:59,167 {'event': 'handshake_ok', 'side': 'csp', 'peer': "('127.0.0.1', 51015)"}
+2025-12-10 12:59:59,167 {'event': 'CSP_IN', 'fc': 3}
+2025-12-10 12:59:59,167 {'event': 'plc_connect', 'host': '127.0.0.1', 'port': 15020}
+2025-12-10 12:59:59,167 {'event': 'CSP_OUT', 'len': 91}
+2025-12-10 12:59:59,167 {'event': 'SSP_IN', 'len': 12}
+2025-12-10 12:59:59,167 {'event': 'SSP_OUT', 'len': 13}
+2025-12-10 12:59:59,167 {'event': 'CSP_IN', 'fc': 6}
+2025-12-10 12:59:59,167 {'event': 'blocked_fc', 'fc': 6}
+2025-12-10 12:59:59,167 {'event': 'CSP_IN', 'fc': 3}
+2025-12-10 12:59:59,167 {'event': 'CSP_OUT', 'len': 91}
+2025-12-10 12:59:59,167 {'event': 'SSP_IN', 'len': 12}
+2025-12-10 12:59:59,167 {'event': 'SSP_OUT', 'len': 13}
+2025-12-10 12:59:59,167 {'event': 'disconnect', 'side': 'csp', 'peer': "('127.0.0.1', 51015)"}
+2025-12-10 12:59:59,167 {'event': 'disconnect', 'side': 'ssp', 'peer': "('127.0.0.1', 51016)"}

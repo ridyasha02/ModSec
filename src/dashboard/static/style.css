@@ -1,0 +1,94 @@
+/* Topology Layout */
+#topology {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: #0f172a;
+    border-radius: 10px;
+}
+
+.node {
+    text-align: center;
+}
+
+.icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 12px;
+    border: 2px solid #38bdf8;
+    background-color: #1e293b;
+    margin-bottom: 6px;
+    transition: 0.3s;
+}
+
+.arrow {
+    font-size: 22px;
+    color: cyan;
+}
+
+.secure-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.packet {
+    width: 10px;
+    height: 10px;
+    background: #10b981;
+    border-radius: 50%;
+    opacity: 0;
+}
+.packet.run {
+    animation: packetFlow 3s linear;
+}
+@keyframes packetFlow {
+    0% { transform: translateX(-50px); opacity:0; }
+    40% { opacity:1; }
+    100% { transform: translateX(50px); opacity:0; }
+}
+
+/* Node alert */
+.alert {
+    border-color: red !important;
+    background-color: rgba(255,0,0,0.2) !important;
+}
+
+/* Popup */
+.popup {
+    display: none;
+    position: fixed;
+    top: 25%;
+    left: 35%;
+    width: 300px;
+    padding: 20px;
+    background: #1e293b;
+    border: 2px solid #38bdf8;
+    border-radius: 10px;
+}
+
+/* Heatmap */
+.heat-box {
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    text-align: center;
+    color: black;
+}
+
+/* Memory & Log Box */
+.memory-box, .log-box {
+    height: 180px;
+    background: black;
+    color: #00ff88;
+    padding: 10px;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+
+body { background:#071025; color:#e6eef6; }
+.card { background:#0f1724; color:#e6eef6; border-radius:8px; }
+.navbar { background:#04263b; }
+.metric { font-size:20px; font-weight:700; }
+pre { background:#061024; color:#c8d6e5; padding:8px; border-radius:6px; }
+.alert-danger { background:#3f1b1b; color:#ffd6d6; }

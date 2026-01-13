@@ -1,0 +1,51 @@
+2025-12-04 14:58:32,512 {'event': 'connect', 'side': 'csp', 'peer': ('127.0.0.1', 22672)}
+2025-12-04 14:58:32,512 {'event': 'connect', 'side': 'ssp', 'peer': ('127.0.0.1', 22673)}
+2025-12-04 14:58:32,527 {'event': 'handshake_success'}
+peer': ('127.0.0.1', 22673)}
+2025-12-04 14:58:32,545 {'event': 'plc_connected', 'plc': ('127.0.0.1', 15020)}
+2025-12-04 14:58:32,548 {'event': 'blocked_fc', 'fc': 6}
+2025-12-04 14:58:32,549 {'event': 'disconnect', 'side': 'csp', 'peer': ('127.0.0.1', 22672)}
+2025-12-04 14:58:32,589 {'event': 'disconnect', 'side': 'ssp', 'peer': ('127.0.0.1', 22673)}
+2025-12-04 15:06:17,588 {'event': 'connect', 'side': 'csp', 'peer': ('127.0.0.1', 5120)}
+2025-12-04 15:06:17,588 {'event': 'connect', 'side': 'ssp', 'peer': ('127.0.0.1', 5121)}
+2025-12-04 15:06:17,588 {'event': 'handshake_success', 'peer': ('127.0.0.1', 5121)}
+2025-12-04 15:06:17,588 {'event': 'handshake_success'}
+2025-12-04 15:06:17,588 {'event': 'plc_connected', 'plc': ('127.0.0.1', 15020)}
+2025-12-04 15:06:17,588 {'event': 'blocked_fc', 'fc': 6}
+2025-12-04 15:06:17,588 {'event': 'csp_error', 'error': 'Socket closed'}
+2025-12-04 15:06:17,588 {'event': 'disconnect', 'side': 'csp', 'peer': ('127.0.0.1', 5120)}
+2025-12-04 15:06:17,588 {'event': 'disconnect', 'side': 'ssp', 'peer': ('127.0.0.1', 5121)}
+2025-12-08 21:55:43.318978 REPLAY_ATTACK simulated
+2025-12-08 21:56:18.487206 REPLAY_ATTACK simulated
+2025-12-08 21:56:21.002200 REPLAY_ATTACK simulated
+2025-12-08 21:56:21.522907 REPLAY_ATTACK simulated
+2025-12-08 21:56:21.704135 REPLAY_ATTACK simulated
+2025-12-08 21:56:23.741047 REPLAY_ATTACK simulated
+2025-12-08 21:58:05.017348 REPLAY_ATTACK simulated
+2025-12-08 22:21:59.900834 REPLAY_ATTACK simulated
+2025-12-09 11:39:15,517 {'event': 'connect', 'side': 'csp', 'peer': ('127.0.0.1', 11997)}
+2025-12-09 11:39:15,533 {'event': 'connect', 'side': 'ssp', 'peer': ('127.0.0.1', 11998)}
+2025-12-09 11:39:15,550 {'event': 'handshake_success', 'peer': ('127.0.0.1', 11998)}
+2025-12-09 11:39:15,550 CSP_OUT ENCRYPTED len=79
+2025-12-09 11:39:15,567 {'event': 'plc_connected', 'plc': ('127.0.0.1', 15020)}
+2025-12-09 11:39:15,606 CSP_IN PLAINTEXT len=13
+2025-12-09 11:39:15,606 {'event': 'blocked_fc', 'fc': 6}
+2025-12-09 11:39:15,606 CSP_OUT BLOCKED_FC fc=6
+2025-12-09 11:39:15,607 CSP_OUT ENCRYPTED len=79
+2025-12-09 11:39:15,607 CSP_IN PLAINTEXT len=13
+2025-12-09 11:39:15,608 csp handler error: Socket closed
+Traceback (most recent call last):
+  File "e:\ModSec\src\csp.py", line 93, in handle_client
+    adu = read_mbap(csock)
+          ^^^^^^^^^^^^^^^^
+  File "e:\ModSec\src\csp.py", line 55, in read_mbap
+    mbap = recv_exact(sock, 7)
+           ^^^^^^^^^^^^^^^^^^^
+  File "e:\ModSec\src\csp.py", line 50, in recv_exact
+    raise ConnectionError("Socket closed")
+ConnectionError: Socket closed
+2025-12-09 11:39:15,609 {'event': 'disconnect', 'side': 'csp', 'peer': ('127.0.0.1', 11997)}
+2025-12-09 11:39:15,612 {'event': 'disconnect', 'side': 'ssp', 'peer': ('127.0.0.1', 11998)}
+2025-12-09 11:41:18,726 {'event': 'connect', 'side': 'ssp', 'peer': ('127.0.0.1', 21875)}
+2025-12-09 11:41:18,726 {'event': 'disconnect', 'side': 'ssp', 'peer': ('127.0.0.1', 21875)}
+2025-12-10 12:19:41,320 {'event': 'ssp_start', 'listen': '127.0.0.1:16002'}

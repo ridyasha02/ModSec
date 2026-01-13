@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ModSec OT Security Dashboard</title>
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #020617;
+            color: #e5e7eb;
+        }
+        .card {
+            background-color: #0f172a;
+            border-radius: 12px;
+            border: 1px solid #1f2937;
+        }
+        .metric {
+            font-size: 32px;
+            font-weight: bold;
+            color: #38bdf8;
+        }
+        pre {
+            max-height: 260px;
+            overflow-y: auto;
+            background: #020617;
+            color: #e5e7eb;
+            padding: 10px;
+            border-radius: 8px;
+        }
+        .badge-mode {
+            font-size: 14px;
+            padding: 6px 10px;
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body>
+    <h1>THIS IS THE NEW DASHBOARD FILE — TEST
+</h1>
+<div class="container-fluid py-3">
+    <div class="d-flex justify-content-between align-items-center mb-3">
+        <h2 class="text-info">ModSec — OT Security Gateway Dashboard</h2>
+        <div>
+            <span id="mode_badge" class="badge bg-secondary badge-mode">Mode: ?</span>
+            <a href="/logout" class="btn btn-outline-light btn-sm ms-2">Logout</a>
+        </div>
+    </div>
+
+    <!-- Metrics row -->
+    <div class="row g-3">
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h6>CSP Packets IN</h6>
+                <div id="csp_in" class="metric">0</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h6>CSP Packets OUT</h6>
+                <div id="csp_out" class="metric">0</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h6>SSP Packets IN</h6>
+                <div id="ssp_in" class="metric">0</div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="card p-3">
+                <h6>SSP Packets OUT</h6>
+                <div id="ssp_out" class="metric">0</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Attack simulation + alerts -->
+    <div class="row g-3 mt-3">
+        <div class="col-md-4">
+            <div class="card p-3">
+                <h5>Attack Simulation</h5>
+                <p class="text-muted small mb-2">
+                    Trigger simulated attacks to test detection & alerting.
+                </p>
+                <button class="btn btn-sm btn-danger mb-2 w-100"
+                        onclick="triggerAttack('replay')">
+                    🔁 Replay Attack
+                </button>
+                <button class="btn btn-sm btn-warning mb-2 w-100"
+                        onclick="triggerAttack('tamper')">
+                    ✏️ Tampering Attack
+                </button>
+                <button class="btn btn-sm btn-info mb-2 w-100"
+                        onclick="triggerAttack('scan')">
+                    🔍 Scan / Recon
+                </button>
+                <div id="attack_msg" class="small text-success mt-1"></div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div class="card p-3">
+                <h5>Security Alerts</h5>
+                <div id="alerts_box"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Raw log view -->
+    <div class="card p-3 mt-3">
+        <h5>Proxy Log (raw)</h5>
+        <pre id="logs">Loading...</pre>
+    </div>
+</div>
+
+<script>
+async function refreshData() {
+    try {
+        const res = await fetch("/api/data");
+        const data = await res.json();
+
+        // Metrics
+        document.getElementById("csp_in").innerText  = data.metrics.csp_in;
+        document.getElementById("csp_out").innerText = data.metrics.csp_out;
+        document.getElementById("ssp_in").innerText  = data.metrics.ssp_in;
+        document.getElementById("ssp_out").innerText = data.metrics.ssp_out;
+
+        // Mode badge
+        const modeBadge = document.getElementById("mode_badge");
+        modeBadge.innerText = "Mode: " + data.mode;
+        modeBadge.className = "badge badge-mode " + 
+            (data.mode === "SECURE" ? "bg-success" : "bg-secondary");
+
+        // Logs
+        document.getElementById("logs").innerText = data.logs || "No logs.";
+
+        // Alerts UI
+        const alertsDiv = document.getElementById("alerts_box");
+        alertsDiv.innerHTML = "";
+        if (data.metrics.alerts.length === 0) {
+            alertsDiv.innerHTML = "<span class='text-muted small'>No alerts yet.</span>";
+        } else {
+            data.metrics.alerts.slice(-10).forEach(a => {
+                const col = a.severity === "high" ? "danger" : "warning";
+                const el = document.createElement("div");
+                el.className = "alert alert-" + col + " py-1 mb-2";
+                el.innerText = a.msg;
+                alertsDiv.appendChild(el);
+            });
+        }
+
+    } catch (e) {
+        console.error("Error refreshing data:", e);
+    }
+}
+
+async function triggerAttack(kind) {
+    const msgDiv = document.getElementById("attack_msg");
+    msgDiv.innerText = "";
+    try {
+        const res = await fetch("/api/attack/" + kind, { method: "POST" });
+        const data = await res.json();
+        if (data.status === "ok") {
+            msgDiv.innerText = "Attack '" + kind + "' simulated. Check alerts/logs.";
+            msgDiv.className = "small text-success";
+            setTimeout(refreshData, 500);
+        } else {
+            msgDiv.innerText = "Error: " + data.msg;
+            msgDiv.className = "small text-danger";
+        }
+    } catch (e) {
+        msgDiv.innerText = "Error triggering attack.";
+        msgDiv.className = "small text-danger";
+    }
+}
+
+// Refresh every 2 seconds
+setInterval(refreshData, 2000);
+refreshData();
+</script>
+</body>
+</html>
